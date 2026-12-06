@@ -1,0 +1,39 @@
+stateDiagram-v2
+  state "Legend" as legend {
+    lg0: Breaks notNine
+    lg1: Path to the notNine bug
+  }
+  class lg0 breaks
+  class lg1 bugPath
+  s0: 0
+  s1: 1
+  s2: 2
+  s3: 3
+  s4: 4
+  s5: 5
+  s6: 6
+  s7: 7
+  s8: 8
+  s9: 9
+  [*] --> s0
+  s0 --> s1: Increment
+  s1 --> s2: Increment
+  s2 --> s3: Increment
+  s3 --> s4: Increment
+  s4 --> s5: Increment
+  s5 --> s6: Increment
+  s6 --> s7: Increment
+  s7 --> s8: Increment
+  s8 --> s9: Increment
+  classDef breaks fill:#ffecee,stroke:#e72e3b,stroke-width:2.5px,color:#cd2834
+  class s0 bugPath
+  class s1 bugPath
+  class s2 bugPath
+  class s3 bugPath
+  class s4 bugPath
+  class s5 bugPath
+  class s6 bugPath
+  class s7 bugPath
+  class s8 bugPath
+  class s9 breaks
+  class s9 bugPath

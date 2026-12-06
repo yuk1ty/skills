@@ -1,0 +1,23 @@
+stateDiagram-v2
+  state "Legend" as legend {
+    lg0: Breaks notTwo
+    lg1: Path to the notTwo bug
+  }
+  class lg0 breaks
+  class lg1 bugPath
+  s0: 0
+  s1: 1
+  s2: 2
+  s3: 3
+  [*] --> s0
+  s0 --> s1: Increment
+  s1 --> s0: Reset
+  s1 --> s2: Increment
+  s2 --> s0: Reset
+  s2 --> s3: Increment
+  s3 --> s0: Reset
+  classDef breaks fill:#ffecee,stroke:#e72e3b,stroke-width:2.5px,color:#cd2834
+  class s0 bugPath
+  class s1 bugPath
+  class s2 breaks
+  class s2 bugPath
